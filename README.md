@@ -36,8 +36,6 @@ PID|1||123456||Doe^John||19800101|M|||123 Main St^^Paris^^75001^FR|||||||
 PV1|1|I|ICU^101^01||||123456^Smith^John|||||||||||V123456|||||||||||||||||||||||||20250103120000
 ```
 
-**Important**: L'application corrige automatiquement les sauts de ligne pour éviter d'envoyer des LF (`\n`) supplémentaires. Seuls les CR (`\r`) sont conservés.
-
 ### Renommer les onglets
 
 1. Cliquez sur le bouton "Renommer l'onglet" dans l'onglet souhaité
@@ -73,8 +71,6 @@ cd HL7Simulator
 dotnet run
 ```
 
-Ou directement depuis Visual Studio en appuyant sur F5.
-
 ## Configuration
 
 La configuration est automatiquement sauvegardée dans :
@@ -109,16 +105,3 @@ Format: `<SOB>message HL7<EOB><CR>`
 - **HL7Server.cs**: Serveur TCP avec support MLLP et parsing HL7
 - **WinMain.cs**: Interface utilisateur avec onglets et logique d'application (notation hongroise)
 - **Program.cs**: Point d'entrée de l'application
-
-## Code Style
-
-Le code utilise la notation hongroise pour les variables :
-- `m_` : Membres de classe (ex: `m_server`, `m_config`)
-- `str` : String (ex: `strMessage`, `strFrameName`)
-- `int` : Integer (ex: `intPort`, `intTabNumber`)
-- `btn` : Button (ex: `btnStartServer`)
-- `txt` : TextBox (ex: `txtIpAddress`)
-- `lbl` : Label (ex: `lblPort`)
-- `grp` : GroupBox (ex: `grpConnection`)
-- `tab` : TabControl (ex: `tabFrames`)
-- `tbp` : TabPage (ex: `tbpFrame1`)
