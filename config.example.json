@@ -1,0 +1,8 @@
+{
+  "IpAddress": "127.0.0.1",
+  "Port": 2575,
+  "Frame1": "MSH|^~\\&|SendingApp|SendingFac|ReceivingApp|ReceivingFac|20250103120000||ADT^A01|MSG00001|P|2.5\rPID|1||123456||Doe^John||19800101|M|||123 Main St^^Paris^^75001^FR|||||||\rPV1|1|I|ICU^101^01||||123456^Smith^John|||||||||||V123456|||||||||||||||||||||||||20250103120000",
+  "Frame2": "MSH|^~\\&|SendingApp|SendingFac|ReceivingApp|ReceivingFac|20250103120000||ORU^R01|MSG00002|P|2.5\rPID|1||654321||Smith^Jane||19900215|F|||456 Oak Ave^^Lyon^^69001^FR|||||||\rOBR|1|ORDER123|RESULT123|CBC^Complete Blood Count|||20250103100000\rOBX|1|NM|WBC^White Blood Count||7.5|10^9/L|4.0-11.0|N|||F",
+  "Frame3": "MSH|^~\\&|SendingApp|SendingFac|ReceivingApp|ReceivingFac|20250103120000||ADT^A08|MSG00003|P|2.5\rEVN|A08|20250103120000\rPID|1||789012||Martin^Pierre||19750530|M|||789 Rue de la Paix^^Marseille^^13001^FR|||||||\rPV1|1|O|ER^ER01^01||||789012^Dupont^Marie|||||||||||V789012|||||||||||||||||||||||||20250103110000",
+  "Frame4": "MSH|^~\\&|SendingApp|SendingFac|ReceivingApp|ReceivingFac|20250103120000||ORM^O01|MSG00004|P|2.5\rPID|1||345678||Durand^Sophie||19850722|F|||321 Boulevard Victor Hugo^^Toulouse^^31000^FR|||||||\rORC|NW|ORDER456||||||20250103120000\rOBR|1|ORDER456||XRAY^Chest X-Ray|||20250103120000"
+}

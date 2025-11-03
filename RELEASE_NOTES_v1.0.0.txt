@@ -1,0 +1,114 @@
+# Release Notes - HL7 Simulator v1.0.0
+
+**Date de sortie:** 03 Janvier 2025
+
+## 🎉 Première version publique
+
+Cette première version stable du Simulateur HL7 Serveur apporte toutes les fonctionnalités essentielles pour simuler un serveur HL7 avec une interface utilisateur intuitive.
+
+## ✨ Fonctionnalités principales
+
+### Serveur HL7
+- ✅ Serveur TCP avec support complet du protocole MLLP
+- ✅ Configuration IP et port personnalisables
+- ✅ Support de connexions multiples simultanées
+- ✅ Génération automatique d'ACK pour chaque message reçu
+- ✅ Parsing HL7 avec la bibliothèque HL7-dotnetcore
+
+### Interface utilisateur
+- ✅ Interface Windows Forms moderne et épurée
+- ✅ 4 onglets pour configurer différentes trames HL7
+- ✅ Possibilité de renommer chaque onglet
+- ✅ Zones de texte de grande taille pour une meilleure lisibilité
+- ✅ Journal des messages avec horodatage
+- ✅ Indicateurs visuels de statut du serveur
+
+### Gestion des données
+- ✅ Persistance automatique de la configuration
+- ✅ Sauvegarde de l'IP, du port, des trames et des noms d'onglets
+- ✅ Fichier de configuration JSON facilement éditable
+- ✅ Correction automatique des sauts de ligne (LF → CR)
+
+### Qualité du code
+- ✅ Code C# .NET 8.0 moderne
+- ✅ Notation hongroise pour une meilleure lisibilité
+- ✅ Architecture modulaire et maintenable
+- ✅ Gestion robuste des erreurs
+- ✅ Thread-safe pour les opérations réseau
+
+## 📦 Contenu de la release
+
+### Fichiers inclus
+- `HL7Simulator.exe` - Application principale (standalone)
+- `LISEZMOI.txt` - Instructions d'utilisation
+- `config.example.json` - Exemple de configuration
+
+### Plateformes supportées
+- Windows 10/11 (64 bits)
+- Version standalone incluant .NET 8.0 Runtime
+
+## 🚀 Démarrage rapide
+
+1. Télécharger et extraire l'archive
+2. Lancer `HL7Simulator.exe`
+3. Configurer l'IP (127.0.0.1) et le port (2575)
+4. Cliquer sur "Démarrer le serveur"
+5. Configurer vos trames dans les onglets
+6. Envoyer des messages aux clients connectés
+
+## 📋 Exemple de configuration
+
+```json
+{
+  "IpAddress": "127.0.0.1",
+  "Port": 2575,
+  "Frame1": "MSH|^~\\&|SendingApp|SendingFac|...",
+  "TabName1": "ADT A01"
+}
+```
+
+## 🐛 Problèmes connus
+
+- Aucun problème majeur connu pour cette version
+
+## 📝 Notes techniques
+
+### Dépendances
+- .NET 8.0 (inclus dans la version standalone)
+- HL7-dotnetcore 2.39.1
+- Microsoft.VisualBasic 10.3.0
+
+### Configuration système
+- Espace disque: ~50 Mo
+- RAM: Minimum 100 Mo
+- Réseau: Un port TCP disponible
+
+## 🔜 Fonctionnalités futures
+
+Les améliorations suivantes sont envisagées pour les prochaines versions:
+- Support HL7 v3 et FHIR
+- Import/export de trames depuis fichiers
+- Historique des messages envoyés/reçus
+- Mode client HL7
+- Support TLS/SSL
+- Validation des messages HL7
+- Templates de messages prédéfinis
+
+## 🙏 Remerciements
+
+Merci d'avoir choisi HL7 Simulator pour vos tests et développements HL7 !
+
+## 📄 Licence
+
+Ce projet est sous licence MIT. Voir le fichier LICENSE pour plus de détails.
+
+## 🐛 Signaler un bug
+
+Si vous rencontrez un problème, n'hésitez pas à créer une issue sur GitHub:
+https://github.com/votre-username/HL7Simulator/issues
+
+---
+
+**Téléchargement:** [HL7Simulator-v1.0.0-win-x64.zip](#)
+
+**Checksum SHA256:** `0D64C3C44CE68CF5AC1F8AC837192182C06DE9D5D235922940C7EF9600883AC6`
